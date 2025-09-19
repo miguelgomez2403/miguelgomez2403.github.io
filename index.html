@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perfil de Desarrollo Personal</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      font-family: "Georgia", serif;
+      line-height: 1.6;
+      background: linear-gradient(135deg, #f9f9f9, #ececec);
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: auto;
+      padding: 50px 25px;
+    }
+
+    header {
+      background: #fff;
+      padding: 40px 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      margin-bottom: 15px;
+      color: #222;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      max-width: 700px;
+      margin: auto;
+      color: #555;
+    }
+
+    section {
+      margin-top: 50px;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 1.8rem;
+      margin-bottom: 40px;
+      position: relative;
+      color: #444;
+    }
+
+    h2::after {
+      content: "";
+      width: 80px;
+      height: 3px;
+      background: #0077b5;
+      display: block;
+      margin: 10px auto 0;
+      border-radius: 2px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    li {
+      background: #fff;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    li:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+    }
+
+    li h3 {
+      margin: 0 0 12px;
+      font-size: 1.2rem;
+      color: #0077b5;
+    }
+
+    li p {
+      margin: 0;
+      text-align: justify;
+      font-size: 1rem;
+      color: #555;
+    }
+
+    footer.social {
+      text-align: center;
+      margin-top: 60px;
+    }
+
+    .social a {
+      margin: 0 15px;
+      font-size: 2rem;
+      color: #333;
+      background: #fff;
+      padding: 12px;
+      border-radius: 50%;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: all 0.3s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .social a:hover {
+      transform: translateY(-4px) scale(1.1);
+    }
+
+    .social a.git:hover {
+      color: #fff;
+      background: #171515;
+    }
+
+    .social a.linkedin:hover {
+      color: #fff;
+      background: #0077b5;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Ingeniería en Desarrollo de Software Multiplataforma<br>
+        Miguel Angel Gómez Garza · 21195 · 10C
+      </h1>
+      <p>
+        Apasionado por la tecnología y la gestión de proyectos, con interés en evolucionar hacia un rol de 
+        <strong>Project Manager (PMO)</strong>, combinando habilidades técnicas con liderazgo estratégico.
+      </p>
+    </header>
+
+    <section>
+      <h2>Proyectos</h2>
+      <ul>
+        <li>
+          <h3>Portal de Seguridad Escolar (Integradora I)</h3>
+          <p>Sitio web en PHP y MySQL que gestiona accesos de estudiantes y visitantes, con reportes en PDF.</p>
+        </li>
+        <li>
+          <h3>App de Recordatorios Médicos (Integradora II)</h3>
+          <p>Aplicación móvil en Kotlin que envía notificaciones de toma de medicamentos con historial y calendario.</p>
+        </li>
+        <li>
+          <h3>Dashboard de Ventas (Integradora III)</h3>
+          <p>Creación de aplicación web en Angular con arquitectura MVC, autenticación por roles y consumo de API REST.</p>
+        </li>
+        <li>
+          <h3>Dashboard de Análisis de Ventas</h3>
+          <p>Panel en React con gráficos dinámicos para analizar ventas en tiempo real, conectado a una API REST.</p>
+        </li>
+        <li>
+          <h3>App de Bienestar Personal</h3>
+          <p>Proyecto inventado: Aplicación móvil con Ionic y Firebase para seguimiento de hábitos, notificaciones push y autenticación con Google.</p>
+        </li>
+      </ul>
+    </section>
+
+    <footer class="social">
+      <a href="https://github.com/gomezgarzagomezmiguel99-creator" target="_blank" class="git">
+        <i class="fab fa-github"></i>
+      </a>
+      <a href="https://www.linkedin.com/in/miguel-g%C3%B3mez-230994265" target="_blank" class="linkedin">
+        <i class="fab fa-linkedin"></i>
+      </a>
+    </footer>
+  </main>
+</body>
+</html>
